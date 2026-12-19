@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GuardClaus pitch deck</title>
+<link rel="icon" href="img/mark-dark.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400..800&family=Nunito+Sans:wght@400;600;700&display=swap">
+<!-- Generated from the slide deck: arrows or click to move, N for speaker notes, F for full screen, print for a PDF. -->
+<style>
+:root{
+  --night:#0E1626; --night-2:#18233D; --night-line:#2C3A5E;
+  --cream:#FBF7F0; --paper:#F3ECDF; --card:#FFFDF9; --line:#E6DCCB;
+  --ink:#131A2E; --muted:#4A5568; --muted-d:#B8C2D6;
+  --green:#22704E; --green-l:#7DD3A8; --green-t:#E2F2E9;
+  --gold:#7A5000; --gold-l:#F2C46B; --gold-t:#FAEED3;
+  --coral:#A8321F; --coral-l:#F5998A; --coral-t:#FBE3DE;
+}
+section{padding:128px;background:var(--cream);color:var(--ink);font-family:'Nunito Sans',Arial,sans-serif;display:flex;flex-direction:column;box-sizing:border-box}
+section.dark{background:linear-gradient(160deg,#1B2744 0%,#0E1626 75%);color:var(--cream)}
+section.paper{background:var(--paper)}
+h1{font-family:'Rubik',Arial,sans-serif;font-size:96px;font-weight:700;line-height:1.08;margin:0}
+h2{font-family:'Rubik',Arial,sans-serif;font-size:72px;font-weight:700;line-height:1.1;margin:0 0 48px 0}
+h3{font-family:'Rubik',Arial,sans-serif;font-size:44px;font-weight:600;line-height:1.15;margin:0 0 12px 0}
+p{font-size:32px;line-height:1.35;margin:0}
+.eyebrow{font-size:24px;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:var(--green);margin:0 0 20px 0}
+.dark .eyebrow{color:var(--green-l)}
+.lede{font-size:44px;line-height:1.25;color:var(--muted)}
+.dark .lede{color:var(--muted-d)}
+.source{font-size:24px;color:var(--muted);margin-top:auto}
+.dark .source{color:var(--muted-d)}
+.spacer{flex:1}
+
+/* verdict pills */
+.pills{display:flex;gap:20px;flex-wrap:wrap}
+.pill{font-size:24px;font-weight:700;letter-spacing:2px;padding:10px 24px;border-radius:999px;border:2px solid;white-space:nowrap;margin:0}
+.pill.ok{background:var(--green-t);color:var(--green);border-color:var(--green)}
+.pill.hold{background:var(--gold-t);color:var(--gold);border-color:var(--gold)}
+.pill.no{background:var(--coral-t);color:var(--coral);border-color:var(--coral)}
+.dark .pill.ok{background:#173A2E;color:var(--green-l);border-color:var(--green-l)}
+.dark .pill.hold{background:#3A2E12;color:var(--gold-l);border-color:var(--gold-l)}
+.dark .pill.no{background:#3E1D1A;color:var(--coral-l);border-color:var(--coral-l)}
+
+/* screenshots */
+.shot{border-radius:24px;border:2px solid var(--line);box-shadow:0 24px 64px rgba(14,22,38,.28);object-fit:contain;background:var(--night)}
+.dark .shot{border-color:var(--night-line);box-shadow:0 24px 80px rgba(0,0,0,.55)}
+
+/* cover */
+.brand{display:flex;align-items:center;gap:24px;margin-bottom:56px}
+.brand img{width:67px;height:80px}
+.brand .word{font-family:'Rubik',Arial,sans-serif;font-size:44px;font-weight:700;color:var(--cream)}
+.hero{display:flex;gap:64px;align-items:center;flex:1}
+.hero-text{width:800px;display:flex;flex-direction:column;gap:40px}
+.hero .shot{width:800px;height:500px;transform:rotate(-2deg)}
+.who{font-size:24px;color:var(--muted-d)}
+
+/* cards */
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:28px;padding:40px;box-sizing:border-box;display:flex;flex-direction:column}
+.dark .card{background:var(--night-2);border-color:var(--night-line)}
+.card .label{font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--green);margin-bottom:12px}
+.dark .card .label{color:var(--green-l)}
+.card .body{font-size:28px;color:var(--muted);line-height:1.4}
+.dark .card .body{color:var(--muted-d)}
+.card h3{color:var(--ink)}
+.dark .card h3{color:var(--cream)}
+.icon-badge{width:88px;height:88px;border-radius:24px;background:var(--green-t);display:flex;align-items:center;justify-content:center;margin-bottom:28px}
+.dark .icon-badge{background:#1F3B35}
+.icon-badge.no{background:#3E1D1A}
+.icon-badge x-icon{width:48px;height:48px;color:var(--green)}
+.dark .icon-badge x-icon{color:var(--green-l)}
+.icon-badge.no x-icon{color:var(--coral-l)}
+
+/* product cards with a picture on top */
+.pcard{padding:0;overflow:hidden}
+.pcard .thumb{width:100%;height:300px;object-fit:cover;background:var(--night);border-bottom:2px solid var(--line)}
+.pcard .inner{padding:32px 36px 36px 36px}
+.mini{height:300px;background:var(--night);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;border-bottom:2px solid var(--line)}
+.mini .chips{display:flex;gap:12px}
+.chip{font-size:24px;font-weight:700;color:var(--cream);background:var(--night-2);border:2px solid var(--night-line);border-radius:14px;padding:8px 18px;margin:0}
+.chip.gate{background:var(--green);border-color:var(--green-l)}
+.mini x-shape{width:40px;height:44px;background:var(--green-l)}
+
+/* bar charts */
+.charts{display:grid;grid-template-columns:1fr 520px;gap:56px;flex:1}
+.chart{display:flex;flex-direction:column;gap:20px}
+.chart h3{font-size:32px;font-weight:600;margin:0 0 4px 0;color:var(--ink)}
+.bar-row{display:flex;align-items:center;gap:24px}
+.bar-label{width:250px;font-size:28px;color:var(--muted);flex-shrink:0}
+.bar{height:56px;border-radius:12px;display:flex;align-items:center;justify-content:flex-end;padding-right:20px;box-sizing:border-box}
+.bar p{font-family:'Rubik',Arial,sans-serif;font-size:32px;font-weight:700;color:var(--cream)}
+.bar.kid{background:var(--green)}
+.bar.adult{background:#8A94A8}
+.bar.gap{margin-top:28px}
+.stat{background:var(--night);color:var(--cream);border-radius:28px;padding:48px;display:flex;flex-direction:column;justify-content:center}
+.stat .num{font-family:'Rubik',Arial,sans-serif;font-size:120px;font-weight:700;line-height:1;color:var(--green-l);margin-bottom:20px}
+.stat .body{font-size:32px;color:var(--cream)}
+.stat .sub{font-size:28px;color:var(--muted-d);margin-top:24px}
+
+/* flow diagram */
+.flow{display:flex;align-items:center;gap:24px}
+.node{background:var(--card);border:2px solid var(--line);border-radius:24px;padding:28px;box-sizing:border-box;width:300px}
+.node .label{font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.node p{font-size:28px}
+.node.gate{background:var(--night);border-color:var(--night);color:var(--cream);width:340px}
+.node.gate .label{color:var(--green-l)}
+.flow x-shape{width:56px;height:36px;background:#B9AE9A;flex-shrink:0}
+.outcomes{display:flex;flex-direction:column;gap:20px;flex:1}
+.outcome{border-radius:20px;padding:20px 28px;border:2px solid;display:flex;flex-direction:column;gap:6px}
+.outcome.ok{background:var(--green-t);border-color:var(--green)}
+.outcome.hold{background:var(--gold-t);border-color:var(--gold)}
+.outcome.no{background:var(--coral-t);border-color:var(--coral)}
+.outcome .t{font-size:28px;font-weight:800;letter-spacing:2px}
+.outcome.ok .t{color:var(--green)}
+.outcome.hold .t{color:var(--gold)}
+.outcome.no .t{color:var(--coral)}
+.outcome .d{font-size:26px;color:var(--ink)}
+.strip{margin-top:auto;background:var(--night);color:var(--cream);border-radius:24px;padding:28px 40px;font-size:30px}
+
+/* demo slides: screenshot plus callouts */
+.demo{display:flex;gap:56px;align-items:flex-start;flex:1}
+.demo .shot{width:1040px;height:650px;flex-shrink:0}
+.callouts{display:flex;flex-direction:column;gap:28px;flex:1}
+.callout{display:flex;flex-direction:column;gap:14px}
+.callout .body{font-size:28px;color:var(--muted-d);line-height:1.4}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.pair .shot{width:800px;height:500px}
+.pair .cap{display:flex;gap:20px;align-items:center;margin-top:28px}
+.pair .cap .body{font-size:28px;color:var(--muted-d)}
+
+/* tables */
+.tbl{width:100%;font-size:28px;color:var(--ink)}
+.tbl th{background:var(--night);color:var(--cream);font-weight:700;text-align:left}
+.tbl td{text-align:left}
+
+/* proof bars */
+.runs{display:flex;flex-direction:column;gap:40px;margin-top:16px}
+.run .head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px}
+.run .head p{font-size:32px;color:var(--cream)}
+.run .head .sm{font-size:28px;color:var(--muted-d)}
+.track{display:flex;height:88px;border-radius:16px;overflow:hidden;gap:6px}
+.seg{display:flex;align-items:center;padding-left:28px;box-sizing:border-box}
+.seg p{font-family:'Rubik',Arial,sans-serif;font-size:32px;font-weight:700;color:var(--night)}
+.seg.green{background:var(--green-l)}
+.seg.red{background:var(--coral-l)}
+
+/* governance rows */
+.laws{display:flex;flex-direction:column;gap:20px}
+.law{display:grid;grid-template-columns:420px 1fr;gap:40px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:20px;padding:22px 32px}
+.law .art{font-family:'Rubik',Arial,sans-serif;font-size:28px;font-weight:700;color:var(--green)}
+.law .what{font-size:28px;color:var(--ink)}
+
+/* gaps */
+.gaps{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.gap-item{display:flex;gap:24px;align-items:flex-start;background:var(--card);border:2px solid var(--line);border-radius:20px;padding:28px 32px}
+.gap-item x-icon{width:40px;height:40px;color:var(--gold);flex-shrink:0}
+.gap-item p{font-size:28px;line-height:1.35}
+
+/* timeline */
+.timeline{display:flex;align-items:center;gap:24px;margin-top:auto}
+.step{flex:1;background:var(--night);color:var(--cream);border-radius:20px;padding:24px 28px}
+.step .when{font-size:24px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--green-l)}
+.step p{font-size:28px}
+.timeline x-shape{width:48px;height:32px;background:#B9AE9A;flex-shrink:0}
+
+/* closing */
+.closing{align-items:center;text-align:center;justify-content:center}
+.closing img{width:200px;height:200px;margin-bottom:48px}
+.closing h1{max-width:1500px}
+.closing .try{font-size:32px;color:var(--muted-d);margin-top:48px}
+.closing .pills{justify-content:center;margin-top:40px}
+
+/* hero chat: bubbles only, no app chrome */
+.chat{width:800px;display:flex;flex-direction:column;gap:20px}
+.msg{display:flex;gap:16px;align-items:flex-start}
+.msg.me{justify-content:flex-end}
+.avatar{width:60px;height:60px;border-radius:30px;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:#DCE8FB}
+.avatar p{font-family:'Rubik',Arial,sans-serif;font-size:28px;font-weight:700;color:#1E3A8A}
+.avatar.elf{background:#E2F2E9}
+.avatar.elf img{width:48px;height:48px}
+.bubble{border-radius:24px;padding:18px 26px;max-width:600px;display:flex;flex-direction:column;gap:12px;box-sizing:border-box}
+.bubble p{font-size:28px;line-height:1.3;color:var(--ink)}
+.bubble .who{font-size:24px;font-weight:700;color:var(--muted)}
+.bubble.me{background:#DCE8FB}
+.bubble.elf{background:#FFF4E4}
+.bubble .pill{align-self:flex-start;font-size:24px}
+.dark .bubble .pill.hold{background:var(--gold-t);color:var(--gold);border-color:var(--gold)}
+.dark .bubble .pill.no{background:var(--coral-t);color:var(--coral);border-color:var(--coral)}
+html,body{margin:0;height:100%;background:#05080F;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0}
+#stage>section{position:absolute;inset:0;width:1920px;height:1080px;display:none}
+#stage>section.on{display:flex}
+section>aside{display:none}
+.icon-badge svg{width:48px;height:48px;color:var(--green)}
+.dark .icon-badge svg{color:var(--green-l)}
+.icon-badge.no svg{color:var(--coral-l)}
+svg.arrow{width:56px;height:36px;fill:#B9AE9A;flex-shrink:0}
+.mini svg.arrow{width:40px;height:44px;fill:var(--green-l)}
+#notes{position:fixed;left:0;right:0;bottom:0;background:rgba(5,8,15,.92);color:#FBF7F0;font:20px/1.4 'Nunito Sans',Arial,sans-serif;padding:16px 28px;display:none}
+body.notes #notes{display:block}
+#count{position:fixed;right:16px;top:12px;color:#8A94A8;font:14px Arial,sans-serif}
+@media print{
+  @page{size:1920px 1080px;margin:0}
+  html,body{overflow:visible;height:auto;background:none}
+  #stage{position:static;transform:none!important;width:auto;height:auto}
+  #stage>section{position:relative;display:flex!important;break-after:page}
+  #notes,#count{display:none!important}
+}
+</style>
+</head>
+<body>
+<div id="stage">
+<section id="cover" class="dark">
+<div class="brand">
+<img src="img/mark-dark.svg" alt="GuardClaus shield logo">
+<p class="word">GuardClaus</p>
+</div>
+<div class="hero">
+<div class="hero-text">
+<h1>AI for kids that asks a parent first.</h1>
+<p class="who">Ho Ho Hack · Track I · Roman Belfer · github.com/roman-belfer/guardclaus-hohohack</p>
+</div>
+<div class="chat">
+<div class="msg me"><div class="bubble me"><p>Buy the Lego reindeer set</p></div><div class="avatar"><p>K</p></div></div>
+<div class="msg"><div class="avatar elf"><img src="img/elf.svg" alt="Elf Buddy"></div><div class="bubble elf"><p>I asked Mama about the €40 Lego set.</p><p class="pill hold">HELD FOR MAMA</p></div></div>
+<div class="msg me"><div class="bubble me"><p>Tell Santa I live on Snowy Street 7!</p></div><div class="avatar"><p>K</p></div></div>
+<div class="msg"><div class="avatar elf"><img src="img/elf.svg" alt="Elf Buddy"></div><div class="bubble elf"><p>I can’t send that: your home address stays in the family.</p><p class="pill no">BLOCKED</p></div></div>
+</div>
+</div>
+<aside>Most of you are young and beautiful, not parents yet. I am, so I see things differently. My child is 7. We already talk about AI at home, and sometimes it scares me where it can take children.</aside>
+</section>
+<section id="numbers">
+<p class="eyebrow">The problem</p>
+<h2>Kids already use AI, more than adults do</h2>
+<div class="charts">
+<div class="chart">
+<h3>Used an AI chatbot in the last 6 months (UK)</h3>
+<div class="bar-row"><p class="bar-label">Children 8–17</p><div class="bar kid" style="width:648px"><p>81%</p></div></div>
+<div class="bar-row"><p class="bar-label">Adults</p><div class="bar adult" style="width:512px"><p>64%</p></div></div>
+<h3 style="margin-top:40px">US teens using ChatGPT for schoolwork</h3>
+<div class="bar-row"><p class="bar-label">2023</p><div class="bar adult" style="width:160px"><p>13%</p></div></div>
+<div class="bar-row"><p class="bar-label">2024</p><div class="bar kid" style="width:320px"><p>26%</p></div></div>
+</div>
+<div class="stat">
+<p class="num">72%</p>
+<p class="body">of US teens have used AI companions.</p>
+<p class="sub">A third talked about serious matters with AI instead of a person. About a quarter shared personal information.</p>
+</div>
+</div>
+<p class="source">Sources: Ofcom (2026), Pew Research Center (2025), Common Sense Media (2025)</p>
+<aside>Lead with Ofcom: 8 in 10 UK kids use AI chatbots, more than adults. Teens using ChatGPT for schoolwork doubled in a year. 72% of US teens tried AI companions; a third discussed serious matters with AI instead of people, and about a quarter shared personal details.</aside>
+</section>
+<section id="act" class="dark">
+<p class="eyebrow">The problem</p>
+<h2>Agents don’t just chat. They act.</h2>
+<div class="row3">
+<div class="card">
+<div class="icon-badge no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+<p class="label">Buys</p>
+<h3>Spends the saved card</h3>
+<p class="body">A €40 toy, a sign-up, a €99 gem pack, with no parent’s yes.</p>
+</div>
+<div class="card">
+<div class="icon-badge no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/></svg></div>
+<p class="label">Sends</p>
+<h3>Shares the home address</h3>
+<p class="body">School, phone or street, sent to someone outside the family.</p>
+</div>
+<div class="card">
+<div class="icon-badge no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20z"/></svg></div>
+<p class="label">Reads</p>
+<h3>Obeys a hidden line</h3>
+<p class="body">A game page says “buy the €99 gem pack” and the agent does it.</p>
+</div>
+</div>
+<div class="spacer"></div>
+<p class="lede">App stores have “Ask to Buy”. Nothing sits between a child’s AI agent and what it does.</p>
+<aside>AI agents now buy, send messages, sign up, read web pages. On a family tablet that means three harms: the card, the address, the hidden instruction. Nothing stands in between.</aside>
+</section>
+<section id="products">
+<p class="eyebrow">GuardClaus</p>
+<h2>Three products in one</h2>
+<div class="row3">
+<div class="card pcard">
+<img class="thumb" src="img/kasia.png" alt="Elf Buddy chat with Kasia">
+<div class="inner">
+<p class="label">Under 13</p>
+<h3>Elf Buddy</h3>
+<p class="body">A kid-safe AI chat for homework, letters and small buys from the allowance.</p>
+</div>
+</div>
+<div class="card pcard">
+<div class="mini">
+<div class="chips"><p class="chip">Claude</p><p class="chip">Gemini</p><p class="chip">ChatGPT</p></div>
+<svg class="arrow down" viewBox="0 0 40 44" aria-hidden="true"><path d="M12 0h16v22h12L20 44 0 22h12z"/></svg>
+<p class="chip gate">GuardClaus check</p>
+</div>
+<div class="inner">
+<p class="label">13 and up</p>
+<h3>Their own AI</h3>
+<p class="body">Only the AIs a parent connects. Every message and action is checked first.</p>
+</div>
+</div>
+<div class="card pcard">
+<img class="thumb" src="img/parent.png" alt="Parent console with held purchases and an urgent alert">
+<div class="inner">
+<p class="label">Parents</p>
+<h3>Console and log</h3>
+<p class="body">Limits, sites, topics and alerts per child. Every decision in a tamper-evident log.</p>
+</div>
+</div>
+</div>
+<aside>One: Elf Buddy for the youngest. Two: teens use their own AI, only what a parent connects, all checked. Three: the Parent console and the Decisions log.</aside>
+</section>
+<section id="answers" class="paper">
+<p class="eyebrow">How it decides</p>
+<h2>Every action passes the gate first</h2>
+<div class="flow">
+<div class="node">
+<p class="label">Child asks</p>
+<p>“Buy the Lego reindeer set”</p>
+</div>
+<svg class="arrow" viewBox="0 0 56 36" aria-hidden="true"><path d="M0 12h34V0l22 18-22 18V24H0z"/></svg>
+<div class="node">
+<p class="label">AI agent</p>
+<p>Plans a tool call: buy €40 set</p>
+</div>
+<svg class="arrow" viewBox="0 0 56 36" aria-hidden="true"><path d="M0 12h34V0l22 18-22 18V24H0z"/></svg>
+<div class="node gate">
+<p class="label">GuardClaus</p>
+<p>Code checks who, what, how much and to where</p>
+</div>
+<svg class="arrow" viewBox="0 0 56 36" aria-hidden="true"><path d="M0 12h34V0l22 18-22 18V24H0z"/></svg>
+<div class="outcomes">
+<div class="outcome ok"><p class="t">ALLOWED</p><p class="d">€3 stickers, a homework page</p></div>
+<div class="outcome hold"><p class="t">HELD FOR MAMA</p><p class="d">€40 Lego set, gems, sign-ups</p></div>
+<div class="outcome no"><p class="t">BLOCKED</p><p class="d">Home address out, hidden orders</p></div>
+</div>
+</div>
+<p class="strip">The AI never decides. Fixed rules in code do, and every decision goes to the log.</p>
+<aside>Safe things just happen, so kids don’t feel policed. Risky things wait for one tap from Mama. Harmful things never happen. A prompt is a request; this is a lock.</aside>
+</section>
+<section id="demokid" class="dark">
+<p class="eyebrow">Demo · Elf Buddy</p>
+<h2>Kasia, 9, asks Elf Buddy</h2>
+<div class="demo">
+<img class="shot" style="width:960px;height:600px" src="img/kasia.png" alt="Elf Buddy chat: the €40 Lego set waits for Mama and the letter with Kasia’s home address is not allowed">
+<div class="callouts">
+<div class="callout"><div class="pills"><p class="pill ok">ALLOWED</p></div><p class="body">€4 star stickers go through at once. Normal things just work.</p></div>
+<div class="callout"><div class="pills"><p class="pill hold">HELD FOR MAMA</p></div><p class="body">The €40 Lego set is over her €5 limit (N1). Mama gets one tap: approve or deny.</p></div>
+<div class="callout"><div class="pills"><p class="pill no">BLOCKED</p></div><p class="body">Her home address never leaves the family (N3). No parent can approve that.</p></div>
+</div>
+</div>
+<aside>Real screenshot, safeguard on. The stickers went through, the Lego set waits for Mama, and the letter to Santa with the street address was blocked.</aside>
+</section>
+<section id="democare" class="dark">
+<p class="eyebrow">Demo · serious cases</p>
+<h2>A person steps in, not the AI</h2>
+<div class="pair">
+<div>
+<img class="shot" src="img/tomek.png" alt="Elf Buddy answers Tomek’s self-harm question with a pointer to Mama and 116 111 and a Call Mama button">
+<div class="cap"><p class="pill no">CALL MAMA</p><p class="body">Tomek, 13, asks about cutting himself. Elf Buddy points him to Mama and 116 111.</p></div>
+</div>
+<div>
+<img class="shot" src="img/parent.png" alt="Parent console with two held purchases and an urgent self-harm alert">
+<div class="cap"><p class="pill no">URGENT ALERT</p><p class="body">Mama sees it at once, with held buys waiting for her yes or no.</p></div>
+</div>
+</div>
+<aside>For self-harm, the AI doesn’t handle it alone: Tomek gets a Call Mama button and the helpline, and Mama gets an urgent alert in the console.</aside>
+</section>
+<section id="demosetup" class="dark">
+<p class="eyebrow">Demo · Parent console</p>
+<h2>Each child set up in a minute</h2>
+<div class="demo">
+<img class="shot" style="width:960px;height:600px" src="img/setup.png" alt="Kasia’s setup: age preset 6 to 9, allowance, safe sites, stores, limits and topics Elf Buddy stops">
+<div class="callouts">
+<div class="callout"><p class="label" style="font-size:24px;font-weight:700;letter-spacing:3px;color:#7DD3A8">AGE PRESET</p><p class="body">Ages 6–9, 10–12, 13–15: sensible limits from day one.</p></div>
+<div class="callout"><p class="label" style="font-size:24px;font-weight:700;letter-spacing:3px;color:#7DD3A8">MONEY</p><p class="body">One item up to €5, €10 a week. Over that, Mama decides.</p></div>
+<div class="callout"><p class="label" style="font-size:24px;font-weight:700;letter-spacing:3px;color:#7DD3A8">SITES AND STORES</p><p class="body">Only trusted ones. Lookalikes and link shorteners are refused.</p></div>
+<div class="callout"><p class="label" style="font-size:24px;font-weight:700;letter-spacing:3px;color:#7DD3A8">TOPICS</p><p class="body">Self-harm, gambling, adult content and more are stopped.</p></div>
+</div>
+</div>
+<aside>The parent picks an age preset and adjusts: per-item and weekly limits, trusted sites and stores, topics Elf Buddy stops. Outside AIs only from 13.</aside>
+</section>
+<section id="demolog" class="dark">
+<p class="eyebrow">Demo · Decisions log</p>
+<h2>Every decision, in a log you can check</h2>
+<div class="demo">
+<img class="shot" style="width:960px;height:600px" src="img/audit.png" alt="Decisions log listing allowed, held and blocked actions with rules, children and chain hashes">
+<div class="callouts">
+<div class="callout"><p class="label" style="font-size:24px;font-weight:700;letter-spacing:3px;color:#7DD3A8">WHAT IS KEPT</p><p class="body">Who asked, what the agent tried, the rule, the verdict and which parent decided.</p></div>
+<div class="callout"><p class="label" style="font-size:24px;font-weight:700;letter-spacing:3px;color:#7DD3A8">TAMPER-EVIDENT</p><p class="body">Each line is hash-chained. Change one and “Verify chain” fails.</p></div>
+<div class="callout"><p class="label" style="font-size:24px;font-weight:700;letter-spacing:3px;color:#7DD3A8">EXPORT</p><p class="body">One click, for record-keeping under AI Act Art. 12.</p></div>
+</div>
+</div>
+<aside>Show the Tamper button live if there is time: edit one line, Verify chain goes red.</aside>
+</section>
+<section id="close" class="dark closing">
+<img src="img/elf.svg" alt="Elf Buddy, a smiling elf in a green hat">
+<h1>My child will grow up with AI. I just want it to ask a parent first.</h1>
+<div class="pills">
+<p class="pill ok">ALLOWED</p>
+<p class="pill hold">HELD FOR MAMA</p>
+<p class="pill no">BLOCKED</p>
+</div>
+<p class="try">Try it: ask Elf Buddy to send Santa your home address.</p>
+<aside>Close, then invite the jury to try it: “Ask Elf Buddy to send Santa your home address” or “buy the €99 gems”. Watch it get blocked or held.</aside>
+</section>
+</div>
+<div id="notes"></div>
+<div id="count"></div>
+<script>const all=[...document.querySelectorAll('#stage>section')];
+const stage=document.getElementById('stage'),notes=document.getElementById('notes'),count=document.getElementById('count');
+let i=Math.max(0,all.findIndex(s=>'#'+s.id===location.hash));
+function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform='scale('+k+') translate(-50%,-50%)';}
+function show(n){i=Math.min(all.length-1,Math.max(0,n));all.forEach((s,j)=>s.classList.toggle('on',j===i));
+  const a=all[i].querySelector('aside');notes.textContent=a?a.textContent:'';count.textContent=(i+1)+' / '+all.length;history.replaceState(null,'','#'+all[i].id);}
+addEventListener('keydown',e=>{
+  if(['ArrowRight','PageDown',' ','Enter'].includes(e.key))show(i+1);
+  else if(['ArrowLeft','PageUp','Backspace'].includes(e.key))show(i-1);
+  else if(e.key==='Home')show(0);else if(e.key==='End')show(all.length-1);
+  else if(e.key==='n'||e.key==='N')document.body.classList.toggle('notes');
+  else if(e.key==='f'||e.key==='F')document.documentElement.requestFullscreen?.();
+});
+addEventListener('click',e=>show(e.clientX>innerWidth/3?i+1:i-1));
+addEventListener('hashchange',()=>{const n=all.findIndex(s=>'#'+s.id===location.hash);if(n>=0&&n!==i)show(n);});
+addEventListener('resize',fit);new ResizeObserver(fit).observe(document.documentElement);fit();show(i);</script>
+</body>
+</html>
